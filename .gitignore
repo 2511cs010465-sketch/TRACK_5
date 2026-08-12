@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+*.pyo
+instance/
+*.zip
+*.log
+error_log.txt
+output.log
+output.txt
+test_out.txt
+test_out.json
+
+# Secrets - NEVER commit these
+.env
+*.env
+
+# User uploaded files (handled by Cloudinary in production)
+static/uploads/
+
+# Render / deploy artifacts
+.render/
+
+# Test / scratch files
+test_gemini.py
+test_gemini2.py
+test_prescription.txt
+test_rx.jpg
+create_test_img.py
+sample_prescription.jpg
+deploy_pa.py
+fetch_pa_logs.py
+list_models.py
+models.txt
+output.txt
